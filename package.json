@@ -1,0 +1,49 @@
+{
+  "name": "listune-db-gateway",
+  "version": "1.0.0",
+  "description": "Secure Data Gateway for Listune.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "echo \"No linter configured yet\"",
+    "test": "echo \"No tests configured yet\""
+  },
+  "keywords": [
+    "listune",
+    "api",
+    "discord",
+    "music-bot"
+  ],
+  "author": {
+    "name": "L RMN",
+    "url": "https://listune.app"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/listune/listune-db-gateway.git"
+  },
+  "bugs": {
+    "url": "https://github.com/listune/listune-db-gateway/issues"
+  },
+  "homepage": "https://github.com/listune/listune-db-gateway#readme",
+  "dependencies": {
+    "@hono/node-server": "^1.14.0",
+    "dotenv": "^16.4.5",
+    "hono": "^4.7.0",
+    "mysql2": "^3.11.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
